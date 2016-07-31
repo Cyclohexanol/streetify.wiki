@@ -6,7 +6,7 @@ The game offers a canvas with basic content. It is completely opened to modding 
 
 ## Table of content
 
-1. [Introduction](https://github.com/Cyclohexanol/streetify/wiki/Introduction)
+1. [Home](https://github.com/Cyclohexanol/streetify/wiki/Home)
 2. [Player Interaction](https://github.com/Cyclohexanol/streetify/wiki/Player-interaction)
 3. [Rendering](https://github.com/Cyclohexanol/streetify/wiki/Rendering)
 4. [The World](https://github.com/Cyclohexanol/streetify/wiki/The-world)
