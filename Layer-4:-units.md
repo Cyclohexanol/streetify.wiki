@@ -1,0 +1,1 @@
+The unit layer. Aliens and animals are drawn on this layer. This is the only layer containing entities that does not have a collision constraint.
