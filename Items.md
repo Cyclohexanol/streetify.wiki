@@ -10,3 +10,9 @@ There is no official currency. It works on trading. At the start alien typically
 - Metals & rocks
 - Plants & seeds
 - Woods
+
+### Wall & floor
+
+- Bed
+- Lamp
+- Chairs
