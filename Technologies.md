@@ -1,0 +1,1 @@
+Technology is a simple tree structure. Technology can require prior technologies to be unlocked. Technologies can make new items, jobs, room types, government structure, skills and actions available to the civilization. A technology can be unlock through research or for basic technologies exploration of the wild or the use of a similar objects.
