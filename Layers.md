@@ -1,0 +1,1 @@
+Layers are use test for object collisions and can be use for the rendering. There are currently 5 layers.
