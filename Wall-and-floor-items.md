@@ -1,0 +1,3 @@
+They are both very similar. They both give bonuses and/or purposes to the room in which they are placed. A painting will give an attractiveness bonus where as bed will give a purpose, sleeping. Some items are restricted to a room "type".
+
+However, they are on different layer allowing them to be combined on the same tile. A painting can be placed behind a shelf as they belong each category respectively. Wall items can only be placed in rooms with walls - see land and buildings section for more information. This means that a farmland can have a scarecrow or a crop plant as it is floor item but cannot have wall lamp.
