@@ -1,0 +1,3 @@
+The concept is that the world is perceived in 2 dimensions - height and width. One "map" forms a street. As the player advances though the game, more streets will be added forming a city and later on cities. The user can move from one street to another using a map menu. The playable map is always rendered as a street. Each ends of the street leads to the "wild". Aliens can go to the wild to bring back resources, animals or knowledge to the civilization though hunting, exploring etc... however, the wild is not rendered and does not have a spacial dimension. Aliens are simply tagged as "in the wild".
+
+The street is a simple 2D array with square tiles. It has different layers to test object collision.
