@@ -14,3 +14,4 @@ The term "room" is used in a very broad way and it does not require to be part o
 - Factory
 - Field
 - Storage
+- Entertainement
