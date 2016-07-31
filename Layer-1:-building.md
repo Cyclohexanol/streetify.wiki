@@ -1,0 +1,1 @@
+The building wall layer. When a building is built. This layer tests that there is no collision with another one. The back walls are drawn on this layer.
