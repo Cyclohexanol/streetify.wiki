@@ -1,0 +1,1 @@
+Units are any entities in the game able to take a decision (no matter how basic). This can include robots in the future.
