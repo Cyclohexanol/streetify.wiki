@@ -1,0 +1,1 @@
+The background landscape. It is mainly decorative and can not be altered. It can however show the seasons, time of the day or even climate.
