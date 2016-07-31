@@ -10,7 +10,7 @@ Genetic traits and character traits. Genetic traits are defined when the alien i
 
 Attributes, skills and genetic traits are stored as numerical values. Character traits are booleans.
 
-## Idead
+## Ideas
 
 ### Characteristic
 
