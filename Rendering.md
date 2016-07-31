@@ -1,0 +1,3 @@
+The game provides a standard render of the entities described below. However, the render and "backend" are totally separated allowing the community to customize the skin of the game.
+
+Separating rendering from the "backend" also allows to skip forwards in time with out losing computational power on graphics. It is possible to imagine playing this game without ever seeing a street, only by view the world in forms of stats and charts, or to leave a world self regulate itself and viewing the result as a timelapse.
