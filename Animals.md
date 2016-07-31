@@ -1,0 +1,1 @@
+Animals can be wild or domesticated. They can come from the wild or breeding. They are usually used to provide food or other basic materials.
