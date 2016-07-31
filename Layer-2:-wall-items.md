@@ -1,0 +1,1 @@
+The item layer. This is where wall items are places and their collision is tested - see items section for more details.
